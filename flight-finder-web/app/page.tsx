@@ -1,8 +1,10 @@
 "use client"
 import {useState} from "react"
 
-export default function Home(){const API_URL = process.env.NEXT_PUBLIC_API_URL || "http://127.0.0.1:8000"
-;
+export default function Home(){
+  // [API HOOK 1 - ADDRESS] Points Next.js to your Python FastAPI backend
+  // (Uses your live Render URL on Vercel, or localhost:8000 on your laptop)
+  const API_URL = process.env.NEXT_PUBLIC_API_URL || "http://127.0.0.1:8000";
   const [origin,setOrigin]=useState("JFK"); // im assming that we will fill these hard coded varaibles
   const [destination,setDestination]= useState("LAX");
   const [outbound_date,setOutbound_date]= useState("2027-01-15");
@@ -21,15 +23,17 @@ export default function Home(){const API_URL = process.env.NEXT_PUBLIC_API_URL |
   async function handleSearch(e: React.FormEvent) {
     e.preventDefault();               // Stops browser page reload on submit!
 
+    // [API HOOK 2 - GET /search-flights] Calls @app.get('/search-flights') in api.py
     const url = `${API_URL}/search-flights?origin=${origin}&destination=${destination}&outbound_date=${outbound_date}&return_date=${return_date}`;
     const res = await fetch(url);
-    const data = await res.json();
-    setResult(data);
+    const data = await res.json();    // Unpacks the JSON dict returned by Python
+    setResult(data);                  // Saves Python's answer into React state so the UI updates
     setLoading(false);
     setLoading(false);
   }
   async function joinClub(e:React.FormEvent){
             e.preventDefault()
+            // [API HOOK 3 - POST /members/signup] Calls @app.post('/members/signup') in api.py
             const res = await fetch(`${API_URL}/members/signup`,{method:"POST",
             headers:{"Content-Type":"application/json"},
             body: JSON.stringify({

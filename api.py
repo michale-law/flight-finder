@@ -9,12 +9,14 @@ from fastapi.middleware.cors import CORSMiddleware
 import Flight_Serch as fs
 import members as m
 import NotifcationManager as NM
+import Scrape as sc
 
 from Flight_Deal import Flight_Finder
 
 app = FastAPI()
 
 notifier = NM. MemberFlightNotifier()
+Scraper =sc.HotelScrapper()
 app.add_middleware(CORSMiddleware, allow_origins=["*"],allow_headers=["*"],allow_methods=["*"])
 
 @app.get('/search-flights')
@@ -34,3 +36,6 @@ def signup_route(member:m.MemberSignUP):
     return m.join_flight_club(member)
 def root():
     return {"message": "Hello World"}
+@app.get("/hotels")
+def hotel_finder(airport:str):
+    return Scraper.Find_hotel(airport)
