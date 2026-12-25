@@ -21,7 +21,7 @@ export default function Home(){const API_URL = process.env.NEXT_PUBLIC_API_URL |
   async function handleSearch(e: React.FormEvent) {
     e.preventDefault();               // Stops browser page reload on submit!
 
-    const url = `${API_URL}/search/flights?origin=${origin}&destination=${destination}&outbound_date=${outbound_date}&return_date=${return_date}`;
+    const url = `${API_URL}/search-flights?origin=${origin}&destination=${destination}&outbound_date=${outbound_date}&return_date=${return_date}`;
     const res = await fetch(url);
     const data = await res.json();
     setResult(data);
