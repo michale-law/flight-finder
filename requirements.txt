@@ -6,3 +6,4 @@ pydantic
 beautifulsoup4
 sqlalchemy
 psycopg[binary]
+

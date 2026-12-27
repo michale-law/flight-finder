@@ -39,7 +39,7 @@ Michale is at **34% complete (Day 45 done)** and already ships **FastAPI + Next.
 ### Exact *100 Days of Code* Keep vs. Skip List (Verified Against Syllabus)
 - **KEEP (Hardcode in FastAPI + Next.js + PostgreSQL — Target: Jan 2027 / 4 Weeks):**
   - [ ] *(Optional 1–2 day rep)* **Day 46:** Spotify Musical Time Machine (`BeautifulSoup` + `spotipy` OAuth with `http://127.0.0.1:8888/callback` → `/music` page).
-  - [ ] **Day 48:** Browser Automation basics (Selenium or Playwright — ~2 days; directly useful for Phase 2 Playwright MCP & SMB automation).
+  - [x] **Day 48 (DONE — Dec 27, 2026!):** Browser Automation with Playwright (`browser_bot.py` JS scraping + pagination to JSON + `test_my_site.py` E2E form/click automation).
   - [x] **Days 63–64 (DONE — Dec 26, 2026!):** Relational Databases (`SQLAlchemy` → live **PostgreSQL on Supabase** in `database.py` + `models.py`).
   - [x] **Days 66–67 & Day 96 (DONE — Dec 26, 2026!):** Full RESTful API design (`GET/POST/PATCH/DELETE` `/watches` + Postgres Flight Club) → **Portfolio Project #1 (API Project)** complete!
   - [ ] **Days 68–69:** Authentication & Security (password hashing, JWT/sessions, user-scoped DB tables).
@@ -114,7 +114,7 @@ Michale is at **34% complete (Day 45 done)** and already ships **FastAPI + Next.
 
 ## 5. Immediate Handoff for Active Coding Chat
 
-- **Current Position:** **Sprint `S1` COMPLETE (Dec 26, 2026!)** — `Flight Finder` migrated off `members.json` onto live **Supabase PostgreSQL + SQLAlchemy** with full REST CRUD (`/watches`) + Figma obsidian/mint redesign!
-- **Next Recommended Sprint:** **Sprint `S2` (2 days) — Browser Automation Micro-Sprint (Playwright / Selenium — Day 48)** → then **Sprint `S3` — Portfolio Project #2 (Data Project: Pandas + NumPy + Next.js Dashboard)**.
+- **Current Position:** **Sprints `S1` & `S2` COMPLETE (Dec 27, 2026!)** — Supabase PostgreSQL CRUD + Figma UI + Playwright Browser Automation done!
+- **Next Recommended Sprint:** **Sprint `S3` — Portfolio Project #2 (Data Project: Pandas + NumPy pipeline + FastAPI analytics endpoint + Next.js interactive dashboard)** (`Days 72, 74, 77` + `Day 81` or `99/100`). *(Quick cloud note: add `DATABASE_URL` to Render → Environment so live Vercel API connects to Supabase!)*
 - **Udemy Transcript Protocol:** Whenever starting a new Udemy module/day, use the browser to read the lecture's **Transcript** sidebar ahead of time (zero video downloads), extract the core engineering concepts, and translate them directly into **FastAPI + Next.js + PostgreSQL** exercises.
 - **Coaching Reminder:** Keep **Strict No-Direct-Coding** for Python and React/TS logic (3 beats: *What it is → Short unrelated example → Michale's turn* + Pushback Pact for typos/bugs). Tailwind CSS styling, explanatory comments, and git/deploy commands remain approved for direct generation.

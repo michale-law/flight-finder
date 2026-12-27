@@ -36,6 +36,7 @@ s# Michale's Software Dev Milestones & Handoff (Dec 2026)
 - **Automated Email Alerts:** Built `NotifcationManager.py` using `smtplib.SMTP_SSL` (Gmail App Password stored safely in `.env`) to email Flight Club members automatically whenever a flight is `<= $400`. Verified live from Render to real Gmail inbox.
 - **Web Scraping (Day 45 — BeautifulSoup4):** Learned browser DevTools HTML inspection, CSS descendant & attribute selectors (`section[aria-labelledby="Sleep"] .vcard`, `.listing-name a`, `.listing-address`), regex price extraction (`re.search`), and built OOP `HotelScrapper` (`Scrape.py`) scraping real airport hotels from Wikivoyage.
 - **Cloud PostgreSQL + SQLAlchemy + Full REST CRUD (Sprint S1 — Dec 26, 2026):** Connected FastAPI to **Supabase PostgreSQL** (Session pooler) using `SQLAlchemy 2.0` + `psycopg[binary]` (`database.py`, `models.py` with `Member` & `PriceWatch` tables, `Depends(get_db)`), migrated Flight Club & email alerts off ephemeral `members.json` onto permanent Postgres, and built full REST CRUD (`GET / POST / PATCH / DELETE /watches` in `watches.py` + `api.py`).
+- **Browser Automation (Sprint S2 — Dec 27, 2026):** Installed **Playwright + Chromium**, scraped JS-rendered multi-page data (`quotes.toscrape.com/js/`) with pagination into structured JSON (`browser_bot.py`), and built live E2E form-filling & button-clicking automation (`test_my_site.py`).
 
 ### Frontend Engineering & Cloud Deployment
 - **Multi-Page Next.js 16 + React + TypeScript + Tailwind CSS App (Figma Redesign):**
