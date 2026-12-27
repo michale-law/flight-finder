@@ -2,6 +2,7 @@
 .venv/
 __pycache__/
 .idea/
+archive/
 cache_*.json
 Flight_data.json
 members.json

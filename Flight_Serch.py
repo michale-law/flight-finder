@@ -1,3 +1,7 @@
+# =============================================================================
+# Flight_Serch.py — External Flight API Client + Local JSON Cache
+# Called by: api.py (GET /search-flights) -> hands cache file path to Flight_Deal.py
+# =============================================================================
 import json
 import os
 import requests
@@ -6,6 +10,8 @@ from dotenv import load_dotenv
 load_dotenv()
 my_secret = os.getenv("HASDATA_API_KEY")
 
+# Checks if this exact route/date search was already cached locally to save API credits.
+# If uncached, calls HasData's Google Flights API, saves the JSON response, and returns the filename.
 def get_or_fetch_flights(origin:str,destination:str,outbound_date:str,return_date:str,):
     cache_file=f"cache_{origin}_{destination}_{outbound_date}_{return_date}.json"
     if not os.path.exists(cache_file):

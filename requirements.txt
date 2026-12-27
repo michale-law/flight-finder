@@ -4,3 +4,5 @@ requests
 python-dotenv
 pydantic
 beautifulsoup4
+sqlalchemy
+psycopg[binary]
